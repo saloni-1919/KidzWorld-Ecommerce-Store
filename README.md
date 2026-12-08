@@ -140,7 +140,7 @@ KidzWorld is a lightweight static web application designed for GitHub Pages host
 
 ## Acknowledgments
 
-Based on the original Kalvium KidzWorld educational project.
+Inspired by the Kalvium KidzWorld educational project.
 
 The original branding and product assets are credited to their respective creators.
 
