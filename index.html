@@ -1,272 +1,134 @@
+
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Kidz World</title>
-    <link rel="stylesheet" href="style.css" />
-  </head>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="KidzWorld — discover books, games and handmade gifts.">
+    <title>KidzWorld | Shop. Have Fun. Repeat.</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
 
-  <body>
-    <!-- Navigation bar -->
-    <nav class="flex space-between">
-      <div>
-        <img src="./assets/kw-logo.png" alt="" />
-      </div>
-      <div id="cart" class="flex">
-        <img src="./assets/cart-icon.png" alt="" />
-        <p>Cart items (<span id="cart-value">0</span>)</p>
-      </div>
+<body>
+    <nav>
+        <a href="index.html" aria-label="KidzWorld home">
+            <img class="logo" src="assets/kw-logo.png" alt="KidzWorld">
+        </a>
+
+        <div class="nav-actions">
+            <button id="wishlist" aria-pressed="false">
+                ♡ Wishlist <span id="wish-count">0</span>
+            </button>
+
+            <button id="cart" class="primary">
+                <img src="assets/cart-icon-white.png" alt="">
+                Cart (<span id="cart-value">0</span>)
+            </button>
+        </div>
     </nav>
-    <!-- Header section -->
+
     <header>
-      <div class="flex header-text">
-        <h1>Shop.</h1>
-        <h1>Have Fun.</h1>
-        <h1>Repeat.</h1>
-        <h5>#NewAndNow</h5>
-      </div>
+        <div class="hero">
+            <h1>Shop.<br>Have Fun.<br>Repeat.</h1>
+            <p>#NewAndNow</p>
+            <a href="#shop" class="hero-link">Explore collection →</a>
+        </div>
     </header>
-    <!-- Books section -->
-    <div class="section-container flex">
-      <div class="section">
-        <h2>Discover New Books</h2>
-        <div class="container flex space-between">
-          <div>
-            <div>
-              <img class="books" src="./assets/book1.png" alt="" />
-              <h3>This was our pact</h3>
-              <h4>Ryan Andrews</h4>
-            </div>
-            <div class="buy flex space-between">
-              <p>$7.49</p>
-              <div id="book1" class="button flex space-evenly">
-                <h6>Add</h6>
-                <img src="./assets/cart-icon-white.png" alt="" />
-              </div>
-            </div>
-          </div>
-          <div>
-            <div>
-              <img
-                class="books"
-                src="http://i1.faceprep.in/prograd-junior/book2.png"
-                alt=""
-              />
-              <h3>The famous five</h3>
-              <h4>Guid Blyton</h4>
-            </div>
-            <div class="buy flex space-between">
-              <p>$4.59</p>
-              <div id="book2" class="button flex space-evenly">
-                <h6>Add</h6>
-                <img src="./assets/cart-icon-white.png" alt="" />
-              </div>
-            </div>
-          </div>
-          <div>
-            <div>
-              <img class="books" src="./assets/book3.png" alt="" />
-              <h3>Matlida</h3>
-              <h4>Roald Dahl</h4>
-            </div>
-            <div class="buy flex space-between">
-              <p>$6.80</p>
-              <div id="book3" class="button flex space-evenly">
-                <h6>Add</h6>
-                <img src="./assets/cart-icon-white.png" alt="" />
-              </div>
-            </div>
-          </div>
-          <div>
-            <div>
-              <img
-                class="books"
-                src="http://i1.faceprep.in/prograd-junior/book4.png"
-                alt=""
-              />
-              <h3>Harry Potter</h3>
-              <h4>JK Rowling</h4>
-            </div>
-            <div class="buy flex space-between">
-              <p>$10</p>
-              <div id="book4" class="button flex space-evenly">
-                <h6>Add</h6>
-                <img src="./assets/cart-icon-white.png" alt="" />
-              </div>
-            </div>
-          </div>
-          <div>
-            <div>
-              <img class="books" src="./assets/book5.png" alt="" />
-              <h3>For Young Readers</h3>
-              <h4>Ruskin Bond</h4>
-            </div>
-            <div class="buy flex space-between">
-              <p>$7.29</p>
-              <div id="book5" class="button flex space-evenly">
-                <h6>Add</h6>
-                <img src="./assets/cart-icon-white.png" alt="" />
-              </div>
-            </div>
-          </div>
-          <div>
-            <div>
-              <img class="books" src="./assets/book6.png" alt="" />
-              <h3>Wimpy Kid - DIY</h3>
-              <h4>Jeff Kinney</h4>
-            </div>
-            <div class="buy flex space-between">
-              <p>$4.99</p>
-              <div id="book6" class="button flex space-evenly">
-                <h6>Add</h6>
-                <img src="./assets/cart-icon-white.png" alt="" />
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
 
-      <!-- game section -->
-      <div class="section">
-        <h2>Discover New Games</h2>
-        <div class="container flex space-between">
-          <div>
+    <main id="shop">
+        <div class="intro">
             <div>
-              <img class="games" src="./assets/dart-board.png" alt="" />
-              <h3>Dart Board</h3>
-              <h4>Wooden board, 16 inches</h4>
+                <p class="eyebrow">THE KIDZWORLD COLLECTION</p>
+                <h2>Find your next favorite</h2>
             </div>
-            <div class="buy flex space-between">
-              <p>$17.49</p>
-              <div id="game1" class="button flex space-evenly">
-                <h6>Add</h6>
-                <img src="./assets/cart-icon-white.png" alt="" />
-              </div>
-            </div>
-          </div>
-          <div>
-            <div>
-              <img class="games" src="./assets/connect-four.png" alt="" />
-              <h3>Connect 4</h3>
-              <h4>Board game, multiplayer</h4>
-            </div>
-            <div class="buy flex space-between">
-              <p>$19.99</p>
-              <div id="game2" class="button flex space-evenly">
-                <h6>Add</h6>
-                <img src="./assets/cart-icon-white.png" alt="" />
-              </div>
-            </div>
-          </div>
-          <div>
-            <div>
-              <img class="games" src="./assets/jenga.png" alt="" />
-              <h3>Jenga</h3>
-              <h4>Wooden blocks, 54 pieces</h4>
-            </div>
-            <div class="buy flex space-between">
-              <p>$20.99</p>
-              <div id="game3" class="button flex space-evenly">
-                <h6>Add</h6>
-                <img src="./assets/cart-icon-white.png" alt="" />
-              </div>
-            </div>
-          </div>
-          <div>
-            <div>
-              <img class="games" src="./assets/monopoly.png" alt="" />
-              <h3>Monopoly</h3>
-              <h4>1.61 x 15.75 x 10.51 inches</h4>
-            </div>
-            <div class="buy flex space-between">
-              <p>$19.49</p>
-              <div id="game4" class="button flex space-evenly">
-                <h6>Add</h6>
-                <img src="./assets/cart-icon-white.png" alt="" />
-              </div>
-            </div>
-          </div>
+            <p>Books, games and little things made with love.</p>
         </div>
-      </div>
 
-      <!-- Craft section -->
-      <div class="section">
-        <h2>Handmade with love</h2>
-        <div class="container flex space-between">
-          <div>
-            <div>
-              <img class="crafts" src="./assets/bookmarks.png" alt="" />
-              <h3>Bookmarks</h3>
-              <h4>Handmade with love</h4>
-            </div>
-            <div class="buy flex space-between">
-              <p>$12.49</p>
-              <div id="craft1" class="button flex space-evenly">
-                <h6>Add</h6>
-                <img src="./assets/cart-icon-white.png" alt="" />
-              </div>
-            </div>
-          </div>
-          <div>
-            <div>
-              <img class="crafts" src="./assets/birthday-card.png" alt="" />
-              <h3>Birthday card</h3>
-              <h4>Handmade with love</h4>
-            </div>
-            <div class="buy flex space-between">
-              <p>$19.99</p>
-              <div id="craft2" class="button flex space-evenly">
-                <h6>Add</h6>
-                <img src="./assets/cart-icon-white.png" alt="" />
-              </div>
-            </div>
-          </div>
-          <div>
-            <div>
-              <img class="crafts" src="./assets/stuffed-toy.png" alt="" />
-              <h3>Stuffed toys</h3>
-              <h4>Handmade with love</h4>
-            </div>
-            <div class="buy flex space-between">
-              <p>$15.99</p>
-              <div id="craft3" class="button flex space-evenly">
-                <h6>Add</h6>
-                <img src="./assets/cart-icon-white.png" alt="" />
-              </div>
-            </div>
-          </div>
-          <div>
-            <div>
-              <img class="crafts" src="./assets/dream-catcher.png" alt="" />
-              <h3>Dream catcher drawing</h3>
-              <h4>Handmade with love</h4>
-            </div>
-            <div class="buy flex space-between">
-              <p>$18.49</p>
-              <div id="craft4" class="button flex space-evenly">
-                <h6>Add</h6>
-                <img src="./assets/cart-icon-white.png" alt="" />
-              </div>
-            </div>
-          </div>
+        <div class="toolbar">
+            <label>
+                Search products
+                <input type="search" id="search" placeholder="Search books, games, gifts...">
+            </label>
+
+            <label>
+                Category
+                <select id="category">
+                    <option value="all">All categories</option>
+                    <option value="books">Books</option>
+                    <option value="games">Games</option>
+                    <option value="crafts">Handmade</option>
+                </select>
+            </label>
+
+            <label>
+                Sort by
+                <select id="sort">
+                    <option value="default">Featured</option>
+                    <option value="low">Price: low to high</option>
+                    <option value="high">Price: high to low</option>
+                    <option value="name">Name: A–Z</option>
+                </select>
+            </label>
         </div>
-      </div>
-    </div>
 
-    <!-- Footer section -->
-    <footer class="flex space-between">
-      <div>
-        <h2>Brought to you by</h2>
-        <img src="./assets/krishti.png" alt="" />
-      </div>
-      <div class="flex" id="details">
-        <h3>Krishti</h3>
-        <p>Made with love ♥️ by Kalvian</p>
-        <p>Talk to me at kristi@gmail.com</p>
-      </div>
+        <p id="results" class="muted" aria-live="polite"></p>
+        <div id="catalog"></div>
+
+        <noscript>
+            Enable JavaScript to browse the interactive catalog.
+        </noscript>
+    </main>
+
+    <footer>
+        <img src="assets/kw-logo.png" alt="KidzWorld">
+
+        <div>
+            <strong>Developed by Saloni Nathani | Kalvian</strong>
+            <p>Portfolio storefront · Demo checkout only</p>
+        </div>
     </footer>
 
-    <script src="./app.js"></script>
-  </body>
+    <dialog id="cart-dialog" aria-labelledby="cart-title">
+        <div class="drawer-head">
+            <h2 id="cart-title">Your cart</h2>
+            <button id="close-cart" aria-label="Close cart">✕</button>
+        </div>
+
+        <div id="cart-items"></div>
+
+        <div class="drawer-bottom">
+            <div class="total">
+                <strong>Subtotal</strong>
+                <strong id="total">$0.00</strong>
+            </div>
+
+            <p class="muted">
+                Demo only. No payment or shipping is collected.
+            </p>
+
+            <button id="checkout" class="primary">
+                Place demo order
+            </button>
+        </div>
+    </dialog>
+
+    <dialog id="confirmation" aria-labelledby="confirmation-title">
+        <div class="confirmation">
+            <p class="eyebrow">DEMO ORDER</p>
+            <h2 id="confirmation-title">Order confirmed!</h2>
+            <p id="order-reference"></p>
+
+            <div id="order-summary"></div>
+
+            <p>No payment was taken and no real order was placed.</p>
+
+            <button id="continue-shopping" class="primary">
+                Continue shopping
+            </button>
+        </div>
+    </dialog>
+
+    <div id="notice" role="status" aria-live="polite"></div>
+</body>
 </html>
